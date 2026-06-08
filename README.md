@@ -22,7 +22,7 @@ Principaux dépôts sur git.unistra.fr/lenny.kastner
  
 ## Projets IUT
  
-### SAE 2.3 - Simulation réseau LAN *(C)*
+### SAE 2.3 - Simulation réseau LAN *(C)* https://github.com/lennyksn/Simulation-reseau-LAN
 Simulation d'un LAN avec stations, switchs, trames Ethernet et algorithme Spanning Tree Protocol (STP).  
 Développement en trio avec GitLab.
  
